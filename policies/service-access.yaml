@@ -1,0 +1,10 @@
+version: 1
+services:
+  api:
+    can_call:
+      - ai-platform
+      - workflow-worker
+  ai-platform:
+    can_call:
+      - vector-store
+      - model-provider
