@@ -2,9 +2,9 @@ version: 1
 services:
   api:
     can_call:
-      - ai-platform
+      - synapse
       - workflow-worker
-  ai-platform:
+  synapse:
     can_call:
       - vector-store
       - model-provider

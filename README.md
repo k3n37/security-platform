@@ -1,4 +1,4 @@
-# security-platform
+# aegis
 
 Secure-by-default patterns for identity, authorization, secrets, and auditability.
 
@@ -8,9 +8,9 @@ This repo exists to define the security baseline for the broader engineering eco
 
 ## Role in the ecosystem
 
-- Security companion to `infrastructure-platform`
-- Protects `master-platform`, `saas-platform`, and `ai-platform`
-- Neighbor to `observability-stack`
+- Security companion to `nimbus`
+- Protects `orbit`, `saas-platform`, and `synapse`
+- Neighbor to `beacon`
 
 ## Status
 
@@ -24,7 +24,7 @@ Docs-first repository with starter threat-model notes and policy examples.
 ## Structure
 
 ```text
-security-platform/
+aegis/
 ├── docs/
 │   └── threat-model.md
 ├── policies/
@@ -41,9 +41,9 @@ Read the threat model and use the sample policy as a baseline when shaping servi
 
 ## Related repositories
 
-- `infrastructure-platform`
-- `observability-stack`
-- `master-platform`
+- `nimbus`
+- `beacon`
+- `orbit`
 - `saas-platform`
 
 ## Future direction
