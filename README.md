@@ -9,7 +9,7 @@ This repo exists to define the security baseline for the broader engineering eco
 ## Role in the ecosystem
 
 - Security companion to `nimbus`
-- Protects `orbit`, `saas-platform`, and `synapse`
+- Protects `orbit`, `summit`, and `synapse`
 - Neighbor to `beacon`
 
 ## Status
@@ -44,7 +44,7 @@ Read the threat model and use the sample policy as a baseline when shaping servi
 - `nimbus`
 - `beacon`
 - `orbit`
-- `saas-platform`
+- `summit`
 
 ## Future direction
 
