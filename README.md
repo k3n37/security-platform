@@ -1,51 +1,34 @@
 # aegis
 
-Secure-by-default patterns for identity, authorization, secrets, and auditability.
-
 ## Purpose
+Protect systems and data through authentication, authorization, secrets handling, and baseline security controls.
 
-This repo exists to define the security baseline for the broader engineering ecosystem.
+## Why it matters
+When security is treated as a late-stage concern, access boundaries weaken and system trust erodes quickly.
 
-## Role in the ecosystem
+## Scope
+This repo focuses on security baselines, service access patterns, and threat-model direction. It does not try to be a full compliance program.
 
-- Security companion to `nimbus`
-- Protects `orbit`, `summit`, and `synapse`
-- Neighbor to `beacon`
+## System Role
+`aegis` is the security layer for the ecosystem. It defines the control points that backend, API, and platform repos should respect.
 
-## Status
+## System Connections
+- Depends on: infrastructure context from `nimbus` and service boundaries from `atlas`.
+- Feeds into: secure service and API implementations.
+- Interacts with: `forge`, `gateway`, `beacon`.
 
-Docs-first repository with starter threat-model notes and policy examples.
+## Core Concepts
+- authentication
+- authorization
+- secret handling
+- least privilege
+- threat modeling
 
-## Tech stack
+## Minimal Artifact
+`docs/threat-model.md` and `policies/service-access.yaml` provide the starter security baseline.
 
-- Markdown
-- YAML policy samples
+## Notes
+Security here is practical system protection: clear access boundaries, explicit assumptions, and controls that map to real services.
 
-## Structure
-
-```text
-aegis/
-├── docs/
-│   └── threat-model.md
-├── policies/
-│   └── service-access.yaml
-├── .editorconfig
-├── .gitignore
-├── README.md
-└── ROADMAP.md
-```
-
-## Getting started
-
-Read the threat model and use the sample policy as a baseline when shaping service access rules.
-
-## Related repositories
-
-- `nimbus`
-- `beacon`
-- `orbit`
-- `summit`
-
-## Future direction
-
-Add policy packs and secure coding guidance grounded in actual platform repos.
+## Next Steps
+Add token-validation patterns, secret rotation notes, and service-level security checklists.
